@@ -30,7 +30,7 @@
     "@type": "Dentist",
     "name": "\"Nome da clínica\"",
     "url": "https://DOMINIO/",
-    "logo": "https://DOMINIO/img/logo.webp",
+    "logo": "https://DOMINIO/img/logo.png",
     "image": "https://DOMINIO/img/og-imagem.jpg",
     "telephone": "+55-\"DDD\"-\"Telefone\"",
     "address": {
@@ -54,9 +54,11 @@
   <!-- ============ TOPO ============ -->
   <header class="topo" id="topo">
     <div class="container topo__barra">
-      <a class="logo" href="#inicio" aria-label="&quot;Nome da clínica&quot; – voltar ao início">
-        <!-- Troque pelo arquivo real: <img src="img/logo.webp" alt="&quot;Nome da clínica&quot;" width="160" height="48"> -->
-        <span class="logo__placeholder">logo aqui</span>
+      <a class="logo" href="#inicio">
+        <img class="logo__img" src="img/logo-390.webp"
+             srcset="img/logo-260.webp 260w, img/logo-390.webp 390w, img/logo-745.webp 745w"
+             sizes="(min-width: 1024px) 134px, 120px"
+             alt="Maciel Centro Odontológico – página inicial" width="745" height="335">
       </a>
 
       <button class="menu-botao" type="button" aria-controls="menu-principal" aria-expanded="false">
@@ -74,7 +76,7 @@
           <li><a href="#localizacao">Como chegar</a></li>
         </ul>
         <a class="btn btn--whatsapp menu__cta"
-           href="https://wa.me/NUMERO_WHATSAPP?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta."
+           href="/agendar"
            target="_blank" rel="noopener noreferrer">
           <img src="img/whatsapp.svg" alt="" width="22" height="22">
           Agendar pelo WhatsApp
@@ -97,7 +99,7 @@
           </p>
           <div class="banner__acoes">
             <a class="btn btn--whatsapp btn--grande"
-               href="https://wa.me/NUMERO_WHATSAPP?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta."
+               href="/agendar"
                target="_blank" rel="noopener noreferrer">
               <img src="img/whatsapp.svg" alt="" width="24" height="24">
               Agendar pelo WhatsApp
@@ -184,23 +186,40 @@
 
         <h3 class="subtitulo">Nossa equipe</h3>
         <ul class="equipe">
-          <li class="pessoa">
-            <div class="foto-placeholder foto-placeholder--pessoa">foto do dentista aqui</div>
-            <h4>Dr(a). "Nome do dentista"</h4>
-            <p class="pessoa__cargo">"Especialidade" · Responsável técnico(a)</p>
-            <p class="pessoa__cro">CRO-"UF" "Número do CRO"</p>
+          <li class="pessoa pessoa--rt">
+            <img class="pessoa__foto" src="img/equipe-luiz-claudio.webp" alt="Foto de Dr. Luiz Cláudio Nunes Maciel" width="217" height="217" loading="lazy" decoding="async">
+            <p class="pessoa__selo">Responsável técnico</p>
+            <h4>Dr. Luiz Cláudio Nunes Maciel</h4>
+            <p class="pessoa__cargo">Ortodontista</p>
+            <p class="pessoa__cro">CRO-MG "Número do CRO"</p>
           </li>
           <li class="pessoa">
-            <div class="foto-placeholder foto-placeholder--pessoa">foto do dentista aqui</div>
-            <h4>Dr(a). "Nome do dentista"</h4>
-            <p class="pessoa__cargo">"Especialidade"</p>
-            <p class="pessoa__cro">CRO-"UF" "Número do CRO"</p>
+            <img class="pessoa__foto" src="img/equipe-ana-carolina.webp" alt="Foto de Dra. Ana Carolina Araújo" width="217" height="217" loading="lazy" decoding="async">
+            <h4>Dra. Ana Carolina Araújo</h4>
+            <p class="pessoa__cargo">Endodontista</p>
+            <p class="pessoa__cro">CRO-MG "Número do CRO"</p>
           </li>
           <li class="pessoa">
-            <div class="foto-placeholder foto-placeholder--pessoa">foto do dentista aqui</div>
-            <h4>Dr(a). "Nome do dentista"</h4>
-            <p class="pessoa__cargo">"Especialidade"</p>
-            <p class="pessoa__cro">CRO-"UF" "Número do CRO"</p>
+            <img class="pessoa__foto" src="img/equipe-vinicius.webp" alt="Foto de Dr. Vinícius Garcez Carneiro" width="217" height="217" loading="lazy" decoding="async">
+            <h4>Dr. Vinícius Garcez Carneiro</h4>
+            <p class="pessoa__cargo">Clínico Geral</p>
+            <p class="pessoa__cro">CRO-MG "Número do CRO"</p>
+          </li>
+          <li class="pessoa">
+            <img class="pessoa__foto" src="img/equipe-fabiola.webp" alt="Foto de Dra. Fabíola Prado Coelho" width="217" height="217" loading="lazy" decoding="async">
+            <h4>Dra. Fabíola Prado Coelho</h4>
+            <p class="pessoa__cargo">Odontopediatra</p>
+            <p class="pessoa__cro">CRO-MG "Número do CRO"</p>
+          </li>
+          <li class="pessoa">
+            <img class="pessoa__foto" src="img/equipe-karoliny.webp" alt="Foto de Karoliny Vieira" width="217" height="217" loading="lazy" decoding="async">
+            <h4>Karoliny Vieira</h4>
+            <p class="pessoa__cargo">"Cargo"</p>
+          </li>
+          <li class="pessoa">
+            <img class="pessoa__foto" src="img/equipe-karen.webp" alt="Foto de Karen Soares da Costa" width="217" height="217" loading="lazy" decoding="async">
+            <h4>Karen Soares da Costa</h4>
+            <p class="pessoa__cargo">"Cargo"</p>
           </li>
         </ul>
       </div>
@@ -218,7 +237,13 @@
         <img src="img/consultorio-1.webp" alt="Consultório com cadeira odontológica" width="600" height="450" loading="lazy" decoding="async"> -->
         <ul class="galeria">
           <li><div class="foto-placeholder">foto da recepção aqui</div></li>
-          <li><div class="foto-placeholder">foto do consultório aqui</div></li>
+          <li>
+            <img src="img/consultorio-960.webp"
+                 srcset="img/consultorio-640.webp 640w, img/consultorio-960.webp 960w"
+                 sizes="(min-width: 1024px) 270px, (min-width: 768px) 45vw, 100vw"
+                 alt="Consultório da clínica com cadeira odontológica, refletor e equipamentos"
+                 width="960" height="720" loading="lazy" decoding="async">
+          </li>
           <li><div class="foto-placeholder">foto da sala de esterilização aqui</div></li>
           <li><div class="foto-placeholder">foto da fachada aqui</div></li>
         </ul>
@@ -331,7 +356,7 @@
             <h3>Contato</h3>
             <ul class="contatos">
               <li>Telefone: <a href="tel:+55NUMERO_TELEFONE">("DDD") "Telefone fixo"</a></li>
-              <li>WhatsApp: <a href="https://wa.me/NUMERO_WHATSAPP" target="_blank" rel="noopener noreferrer">("DDD") "Número do WhatsApp"</a></li>
+              <li>WhatsApp: <a href="/whatsapp" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp</a></li>
               <li>E-mail: <a href="mailto:EMAIL_DA_CLINICA">"E-mail da clínica"</a></li>
             </ul>
           </div>
@@ -344,7 +369,7 @@
       <div class="container">
         <h2 id="titulo-golpe">⚠️ Atenção a golpes</h2>
         <p>
-          Nosso <strong>único WhatsApp oficial</strong> é <strong>("DDD") "Número do WhatsApp"</strong>.
+          Nosso <strong>único WhatsApp oficial</strong> é o que abre pelo botão <strong>“Agendar pelo WhatsApp”</strong> deste site.
           Não solicitamos pagamentos antecipados, PIX de "sinal" ou dados bancários por outros números.
           Na dúvida, ligue para <strong>("DDD") "Telefone fixo"</strong>.
         </p>
@@ -356,21 +381,25 @@
   <footer class="rodape">
     <div class="container rodape__grid">
       <div>
-        <span class="logo__placeholder logo__placeholder--claro">logo aqui</span>
+        <span class="rodape__logo">
+          <img src="img/logo-390.webp"
+               srcset="img/logo-390.webp 390w, img/logo-745.webp 745w"
+               sizes="180px" alt="Maciel Centro Odontológico" width="745" height="335" loading="lazy" decoding="async">
+        </span>
         <p class="rodape__nome">"Nome da clínica"</p>
         <p>CNPJ: "CNPJ da clínica"</p>
         <p>Inscrição da clínica no CRO-"UF": "Número de inscrição da clínica"</p>
       </div>
       <div>
         <h2 class="rodape__titulo">Responsável técnico</h2>
-        <p>Dr(a). "Nome do responsável técnico"<br>CRO-"UF" "Número do CRO"</p>
+        <p>Dr. Luiz Cláudio Nunes Maciel<br>CRO-MG "Número do CRO"</p>
       </div>
       <div>
         <h2 class="rodape__titulo">Contato</h2>
         <address>
           "Rua e número" – "Bairro"<br>"Cidade"/"UF" – CEP "CEP"<br>
           <a href="tel:+55NUMERO_TELEFONE">("DDD") "Telefone fixo"</a><br>
-          <a href="https://wa.me/NUMERO_WHATSAPP" target="_blank" rel="noopener noreferrer">WhatsApp: ("DDD") "Número do WhatsApp"</a>
+          <a href="/whatsapp" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp</a>
         </address>
       </div>
     </div>
@@ -382,7 +411,7 @@
 
   <!-- Botão flutuante de WhatsApp (link puro, sem plugin de terceiros) -->
   <a class="btn-whatsapp-flutuante"
-     href="https://wa.me/NUMERO_WHATSAPP?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta."
+     href="/agendar"
      target="_blank" rel="noopener noreferrer"
      aria-label="Agendar consulta pelo WhatsApp">
     <img src="img/whatsapp.svg" alt="" width="28" height="28">

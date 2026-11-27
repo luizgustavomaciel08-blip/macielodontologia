@@ -140,6 +140,15 @@ address { font-style: normal; }
 }
 .logo__placeholder--claro { border-color: #fff; color: #fff; margin-bottom: 1rem; }
 
+/* Logo real: altura fixa, largura proporcional (arquivo é 745×335) */
+.logo__img { width: auto; height: 54px; }
+/* Rodapé escuro: a logo fica num "cartão" branco para manter as cores originais */
+.rodape__logo {
+  display: inline-block; margin-bottom: 1rem; padding: 10px 14px;
+  background: #fff; border-radius: 12px;
+}
+.rodape__logo img { width: 180px; height: auto; }
+
 .menu-botao {
   display: none; /* só aparece quando o JS está ativo (ver html.js abaixo) */
   align-items: center; gap: .5rem;
@@ -229,14 +238,24 @@ html.js .menu.aberto { display: block; }
 
 /* Sobre / equipe */
 .sobre__texto { max-width: 760px; }
-.equipe { list-style: none; display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+.equipe { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
 .pessoa {
-  padding: 1.5rem; text-align: center; background: #fff;
+  padding: .9rem .6rem; text-align: center; background: #fff;
   border-radius: var(--raio); border: 1px solid var(--borda);
 }
-.pessoa h4 { font-size: 1.15rem; margin-bottom: .25rem; }
+.pessoa h4 { font-size: 1rem; margin-bottom: .25rem; }
+/* Foto da equipe: cantos arredondados escondem as bordas da arte original */
+.pessoa__foto {
+  width: 100%; max-width: 200px; aspect-ratio: 1; object-fit: cover;
+  margin: 0 auto .9rem; border-radius: 18px; box-shadow: var(--sombra);
+}
+.pessoa--rt { border: 2px solid var(--verde); }
+.pessoa__selo {
+  display: inline-block; margin: 0 0 .5rem; padding: 3px 10px; border-radius: 999px;
+  background: var(--verde-claro); color: var(--verde-escuro); font-size: .8rem; font-weight: 700;
+}
 .pessoa__cargo { margin: 0; color: var(--texto-suave); }
-.pessoa__cro { margin: .5rem 0 0; font-weight: 700; color: var(--verde-escuro); }
+.pessoa__cro { margin: .4rem 0 0; font-size: .9rem; font-weight: 700; color: var(--verde-escuro); }
 
 /* Estrutura */
 .galeria { list-style: none; display: grid; grid-template-columns: 1fr; gap: 1rem; }
@@ -341,12 +360,14 @@ html.js .menu.aberto { display: block; }
   .banner { padding: 4rem 0; }
   .banner__acoes { flex-direction: row; flex-wrap: wrap; }
   .servicos { grid-template-columns: repeat(2, 1fr); }
-  .equipe { grid-template-columns: repeat(2, 1fr); }
+  .equipe { grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .pessoa { padding: 1.5rem 1rem; }
+  .pessoa h4 { font-size: 1.15rem; }
   .galeria { grid-template-columns: repeat(2, 1fr); }
   .convenios { grid-template-columns: repeat(3, 1fr); }
   .mapa { aspect-ratio: 16 / 9; }
   .local__botoes { flex-direction: row; flex-wrap: wrap; }
-  .rodape { padding-bottom: 3rem; }
+  .rodape { padding-bottom: 6.5rem; } /* espaço para o botão flutuante não cobrir os links */
   .rodape__grid { grid-template-columns: repeat(2, 1fr); }
   .rodape__base { flex-direction: row; justify-content: space-between; align-items: center; }
 }
@@ -365,10 +386,10 @@ html.js .menu.aberto { display: block; }
   .menu__lista a { border: 0; padding: 0 .75rem; border-radius: 8px; }
   .menu__lista a:hover, .menu__lista a.ativo { background: var(--azul-claro); }
   .menu__cta { width: auto; margin: 0; }
+  .logo__img { height: 60px; }
 
   .banner__grid { grid-template-columns: 1.1fr 1fr; align-items: center; gap: 3rem; }
   .servicos { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-  .equipe { grid-template-columns: repeat(3, 1fr); }
   .galeria { grid-template-columns: repeat(4, 1fr); }
   .convenios { grid-template-columns: repeat(5, 1fr); }
   .local { grid-template-columns: 1.4fr 1fr; align-items: start; }

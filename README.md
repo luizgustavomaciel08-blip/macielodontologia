@@ -23,7 +23,6 @@ robots.txt, sitemap.xml, .well-known/security.txt
 
 | Marcador | Trocar por | Exemplo |
 |---|---|---|
-| `NUMERO_WHATSAPP` | 55 + DDD + número, só dígitos | `5534999999999` |
 | `NUMERO_TELEFONE` | DDD + número, só dígitos | `3432100000` |
 | `EMAIL_DA_CLINICA` / `EMAIL_DO_ENCARREGADO` | e-mails | `contato@clinica.com.br` |
 | `CODIGO_DO_MAPA` | valor `pb=` do código de incorporação do Google Maps | |
@@ -31,6 +30,9 @@ robots.txt, sitemap.xml, .well-known/security.txt
 | `DOMINIO` | domínio final | `www.clinica.com.br` |
 
 Também atualize os horários no JSON-LD (`<script type="application/ld+json">` no `index.html`).
+
+## WhatsApp
+Os links do site apontam para `/agendar` (com mensagem pronta) e `/whatsapp`. O número fica **só** no arquivo `_redirects`, nunca no HTML. Para trocar o número, edite apenas o `_redirects`. Esses links só funcionam com o site publicado; abrindo o `index.html` direto do computador, eles não abrem (use o `site-completo.html` para testar).
 
 ## Publicação (Netlify ou Cloudflare Pages)
 1. Repositório **privado** no GitHub → conectar na Netlify/Cloudflare Pages (deploy automático a cada `git push`).

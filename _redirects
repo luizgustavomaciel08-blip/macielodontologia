@@ -1,0 +1,7 @@
+# Redirecionamentos do servidor (Netlify / Cloudflare Pages).
+# O número do WhatsApp fica SÓ aqui, fora do HTML: robôs que coletam
+# telefones lendo o código das páginas não o encontram.
+# 302 = temporário: se o número mudar, os navegadores não guardam o antigo.
+
+/agendar    https://api.whatsapp.com/send?phone=5534991159389&text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta.  302
+/whatsapp   https://api.whatsapp.com/send?phone=5534991159389  302
