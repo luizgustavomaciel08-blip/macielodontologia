@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://"dominio-da-clinica.com.br"/sitemap.xml

@@ -1,0 +1,12 @@
+# Nunca versionar segredos
+.env
+.env.*
+*.pem
+*.key
+secrets/
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/

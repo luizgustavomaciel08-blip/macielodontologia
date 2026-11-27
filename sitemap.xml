@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Troque DOMINIO pelo domínio real da clínica (ex.: www.suaclinica.com.br) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://DOMINIO/</loc></url>
+  <url><loc>https://DOMINIO/politica-de-privacidade.html</loc></url>
+</urlset>

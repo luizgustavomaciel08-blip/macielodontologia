@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>"Nome da clínica" | Dentista em "Cidade" – Implantes, Ortodontia e Clareamento</title>
+  <meta name="description" content="Clínica odontológica em &quot;Cidade&quot;/&quot;UF&quot;. Implantes, ortodontia, clareamento e clínica geral. Agende sua avaliação pelo WhatsApp.">
+  <meta name="theme-color" content="#1E5AA8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://DOMINIO/">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph (prévia ao compartilhar o link no WhatsApp/redes sociais) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="&quot;Nome da clínica&quot; – Clínica Odontológica em &quot;Cidade&quot;">
+  <meta property="og:description" content="Agende sua avaliação pelo WhatsApp.">
+  <meta property="og:url" content="https://DOMINIO/">
+  <meta property="og:image" content="https://DOMINIO/img/og-imagem.jpg">
+
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Sem "defer" de propósito: o arquivo é pequeno e marca o JS ativo antes de desenhar a página (evita o menu "piscar" aberto no celular). -->
+  <script src="js/main.js"></script>
+
+  <!-- Dados estruturados (schema.org/Dentist). É um bloco de DADOS, não executa código. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "\"Nome da clínica\"",
+    "url": "https://DOMINIO/",
+    "logo": "https://DOMINIO/img/logo.webp",
+    "image": "https://DOMINIO/img/og-imagem.jpg",
+    "telephone": "+55-\"DDD\"-\"Telefone\"",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "\"Rua e número\"",
+      "addressLocality": "\"Cidade\"",
+      "addressRegion": "\"UF\"",
+      "postalCode": "\"CEP\"",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ============ TOPO ============ -->
+  <header class="topo" id="topo">
+    <div class="container topo__barra">
+      <a class="logo" href="#inicio" aria-label="&quot;Nome da clínica&quot; – voltar ao início">
+        <!-- Troque pelo arquivo real: <img src="img/logo.webp" alt="&quot;Nome da clínica&quot;" width="160" height="48"> -->
+        <span class="logo__placeholder">logo aqui</span>
+      </a>
+
+      <button class="menu-botao" type="button" aria-controls="menu-principal" aria-expanded="false">
+        <span class="menu-botao__icone" aria-hidden="true"></span>
+        <span class="menu-botao__texto">Menu</span>
+      </button>
+
+      <nav class="menu" id="menu-principal" aria-label="Menu principal">
+        <ul class="menu__lista">
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#estrutura">Estrutura</a></li>
+          <li><a href="#convenios">Convênios</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+          <li><a href="#localizacao">Como chegar</a></li>
+        </ul>
+        <a class="btn btn--whatsapp menu__cta"
+           href="https://wa.me/NUMERO_WHATSAPP?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta."
+           target="_blank" rel="noopener noreferrer">
+          <img src="img/whatsapp.svg" alt="" width="22" height="22">
+          Agendar pelo WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ BANNER ============ -->
+    <section class="banner" id="inicio" aria-labelledby="titulo-principal">
+      <div class="container banner__grid">
+        <div class="banner__texto">
+          <p class="etiqueta">Clínica odontológica em "Cidade"/"UF"</p>
+          <h1 id="titulo-principal">Cuidado odontológico completo, com atenção a cada detalhe</h1>
+          <p class="banner__sub">
+            Atendimento humanizado para toda a família, com profissionais qualificados
+            e estrutura moderna. Agende sua avaliação de forma rápida pelo WhatsApp.
+          </p>
+          <div class="banner__acoes">
+            <a class="btn btn--whatsapp btn--grande"
+               href="https://wa.me/NUMERO_WHATSAPP?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta."
+               target="_blank" rel="noopener noreferrer">
+              <img src="img/whatsapp.svg" alt="" width="24" height="24">
+              Agendar pelo WhatsApp
+            </a>
+            <a class="btn btn--contorno btn--grande" href="#servicos">Conheça os serviços</a>
+          </div>
+          <ul class="banner__selos">
+            <li>"Anos de experiência" anos de experiência</li>
+            <li>Aceitamos convênios</li>
+            <li>Atendimento aos sábados</li>
+          </ul>
+        </div>
+        <div class="banner__imagem">
+          <!-- Troque por foto REAL da clínica (com autorização de quem aparece):
+          <picture>
+            <source srcset="img/banner-800.webp 800w, img/banner-1200.webp 1200w" type="image/webp">
+            <img src="img/banner-800.jpg" alt="Recepção da &quot;Nome da clínica&quot;" width="800" height="600" fetchpriority="high">
+          </picture> -->
+          <div class="foto-placeholder foto-placeholder--banner">foto da clínica aqui</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="secao" id="servicos" aria-labelledby="titulo-servicos">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="etiqueta">O que fazemos</p>
+          <h2 id="titulo-servicos">Nossos serviços</h2>
+          <p>Cada tratamento começa com uma avaliação individual. O plano é definido junto com você.</p>
+        </header>
+
+        <ul class="servicos">
+          <li class="card card--azul">
+            <img class="card__icone" src="img/icone-dente.svg" alt="" width="48" height="48" loading="lazy">
+            <h3>Clínica geral</h3>
+            <p>Consultas de rotina, limpeza (profilaxia), restaurações e prevenção para todas as idades.</p>
+          </li>
+          <li class="card card--verde">
+            <img class="card__icone" src="img/icone-dente.svg" alt="" width="48" height="48" loading="lazy">
+            <h3>Implantes dentários</h3>
+            <p>Reposição de dentes perdidos, com planejamento feito a partir de exames e avaliação clínica.</p>
+          </li>
+          <li class="card card--laranja">
+            <img class="card__icone" src="img/icone-dente.svg" alt="" width="48" height="48" loading="lazy">
+            <h3>Ortodontia</h3>
+            <p>Aparelhos fixos e alinhadores para correção da posição dos dentes e da mordida.</p>
+          </li>
+          <li class="card card--azul">
+            <img class="card__icone" src="img/icone-dente.svg" alt="" width="48" height="48" loading="lazy">
+            <h3>Clareamento dental</h3>
+            <p>Clareamento de consultório ou caseiro supervisionado, indicado após avaliação.</p>
+          </li>
+          <li class="card card--verde">
+            <img class="card__icone" src="img/icone-dente.svg" alt="" width="48" height="48" loading="lazy">
+            <h3>Odontopediatria</h3>
+            <p>Atendimento especial para crianças, com acolhimento e orientação para os pais.</p>
+          </li>
+          <li class="card card--laranja">
+            <img class="card__icone" src="img/icone-dente.svg" alt="" width="48" height="48" loading="lazy">
+            <h3>"Outro serviço"</h3>
+            <p>"Descrição do serviço"</p>
+          </li>
+        </ul>
+        <!-- Ética (CFO): não prometa resultados ("sorriso perfeito garantido"), não divulgue preços
+             promocionais nem use termos como "o melhor", "o único", "sem dor". -->
+      </div>
+    </section>
+
+    <!-- ============ SOBRE / EQUIPE ============ -->
+    <section class="secao secao--clara" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="etiqueta">Quem somos</p>
+          <h2 id="titulo-sobre">Sobre a clínica</h2>
+        </header>
+
+        <div class="sobre">
+          <div class="sobre__texto">
+            <p>"Texto sobre a história da clínica"</p>
+            <p>"Missão e valores da clínica"</p>
+          </div>
+        </div>
+
+        <h3 class="subtitulo">Nossa equipe</h3>
+        <ul class="equipe">
+          <li class="pessoa">
+            <div class="foto-placeholder foto-placeholder--pessoa">foto do dentista aqui</div>
+            <h4>Dr(a). "Nome do dentista"</h4>
+            <p class="pessoa__cargo">"Especialidade" · Responsável técnico(a)</p>
+            <p class="pessoa__cro">CRO-"UF" "Número do CRO"</p>
+          </li>
+          <li class="pessoa">
+            <div class="foto-placeholder foto-placeholder--pessoa">foto do dentista aqui</div>
+            <h4>Dr(a). "Nome do dentista"</h4>
+            <p class="pessoa__cargo">"Especialidade"</p>
+            <p class="pessoa__cro">CRO-"UF" "Número do CRO"</p>
+          </li>
+          <li class="pessoa">
+            <div class="foto-placeholder foto-placeholder--pessoa">foto do dentista aqui</div>
+            <h4>Dr(a). "Nome do dentista"</h4>
+            <p class="pessoa__cargo">"Especialidade"</p>
+            <p class="pessoa__cro">CRO-"UF" "Número do CRO"</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ESTRUTURA ============ -->
+    <section class="secao" id="estrutura" aria-labelledby="titulo-estrutura">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="etiqueta">Nosso espaço</p>
+          <h2 id="titulo-estrutura">Estrutura</h2>
+          <p>Ambiente confortável, equipamentos modernos e protocolos rigorosos de esterilização.</p>
+        </header>
+        <!-- Exemplo de foto real:
+        <img src="img/consultorio-1.webp" alt="Consultório com cadeira odontológica" width="600" height="450" loading="lazy" decoding="async"> -->
+        <ul class="galeria">
+          <li><div class="foto-placeholder">foto da recepção aqui</div></li>
+          <li><div class="foto-placeholder">foto do consultório aqui</div></li>
+          <li><div class="foto-placeholder">foto da sala de esterilização aqui</div></li>
+          <li><div class="foto-placeholder">foto da fachada aqui</div></li>
+        </ul>
+        <ul class="diferenciais">
+          <li>Acessibilidade para cadeirantes</li>
+          <li>Esterilização em autoclave</li>
+          <li>"Outro diferencial"</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONVÊNIOS ============ -->
+    <section class="secao secao--clara" id="convenios" aria-labelledby="titulo-convenios">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="etiqueta">Planos aceitos</p>
+          <h2 id="titulo-convenios">Convênios</h2>
+          <p>Atendemos particular e os seguintes convênios. Confirme a cobertura do seu plano pelo WhatsApp.</p>
+        </header>
+        <ul class="convenios">
+          <li>"Nome do convênio 1"</li>
+          <li>"Nome do convênio 2"</li>
+          <li>"Nome do convênio 3"</li>
+          <li>"Nome do convênio 4"</li>
+          <li>Particular</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PERGUNTAS FREQUENTES ============ -->
+    <section class="secao" id="duvidas" aria-labelledby="titulo-duvidas">
+      <div class="container container--estreito">
+        <header class="secao__cabecalho">
+          <p class="etiqueta">Dúvidas</p>
+          <h2 id="titulo-duvidas">Perguntas frequentes</h2>
+        </header>
+        <!-- <details> funciona sem JavaScript e é acessível por padrão -->
+        <div class="faq">
+          <details>
+            <summary>Como faço para agendar uma consulta?</summary>
+            <p>Clique em “Agendar pelo WhatsApp” e envie a mensagem. Nossa equipe responde em horário de atendimento e confirma o melhor dia e horário para você.</p>
+          </details>
+          <details>
+            <summary>Vocês atendem por convênio?</summary>
+            <p>Sim. Veja a lista na seção <a href="#convenios">Convênios</a>. Se o seu plano não estiver lá, pergunte pelo WhatsApp.</p>
+          </details>
+          <details>
+            <summary>Atendem crianças?</summary>
+            <p>Sim, temos atendimento de odontopediatria. Recomendamos a primeira consulta logo após o nascimento dos primeiros dentes.</p>
+          </details>
+          <details>
+            <summary>Atendem urgências?</summary>
+            <p>"Política de atendimento de urgência da clínica"</p>
+          </details>
+          <details>
+            <summary>Quais formas de pagamento são aceitas?</summary>
+            <p>"Formas de pagamento". <strong>Importante:</strong> nunca solicitamos pagamento antecipado por números diferentes do nosso WhatsApp oficial.</p>
+          </details>
+          <details>
+            <summary>Preciso levar algum documento?</summary>
+            <p>Traga um documento com foto e, se for usar convênio, a carteirinha do plano.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCALIZAÇÃO E HORÁRIOS ============ -->
+    <section class="secao secao--clara" id="localizacao" aria-labelledby="titulo-localizacao">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="etiqueta">Visite-nos</p>
+          <h2 id="titulo-localizacao">Como chegar</h2>
+        </header>
+
+        <div class="local">
+          <div class="mapa">
+            <!-- Google Maps → Compartilhar → Incorporar um mapa → copie SÓ o valor do src e cole abaixo.
+                 O "sandbox" limita o que o iframe pode fazer (defesa extra). -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=CODIGO_DO_MAPA"
+              title="Localização da &quot;Nome da clínica&quot; no mapa"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
+              allowfullscreen></iframe>
+          </div>
+
+          <div class="local__info">
+            <h3>Endereço</h3>
+            <address>
+              "Rua e número" – "Bairro"<br>
+              "Cidade"/"UF" – CEP "CEP"<br>
+              "Ponto de referência"
+            </address>
+            <div class="local__botoes">
+              <a class="btn btn--contorno" href="https://www.google.com/maps/search/?api=1&amp;query=ENDERECO_CODIFICADO" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
+              <a class="btn btn--contorno" href="https://waze.com/ul?q=ENDERECO_CODIFICADO&amp;navigate=yes" target="_blank" rel="noopener noreferrer">Abrir no Waze</a>
+            </div>
+
+            <h3>Horário de atendimento</h3>
+            <table class="horarios">
+              <caption class="sr-only">Horário de atendimento da clínica</caption>
+              <tbody>
+                <tr><th scope="row">Segunda a sexta</th><td>"Horário" (ex.: 8h às 18h)</td></tr>
+                <tr><th scope="row">Sábado</th><td>"Horário" (ex.: 8h às 12h)</td></tr>
+                <tr><th scope="row">Domingo e feriados</th><td>Fechado</td></tr>
+              </tbody>
+            </table>
+
+            <h3>Contato</h3>
+            <ul class="contatos">
+              <li>Telefone: <a href="tel:+55NUMERO_TELEFONE">("DDD") "Telefone fixo"</a></li>
+              <li>WhatsApp: <a href="https://wa.me/NUMERO_WHATSAPP" target="_blank" rel="noopener noreferrer">("DDD") "Número do WhatsApp"</a></li>
+              <li>E-mail: <a href="mailto:EMAIL_DA_CLINICA">"E-mail da clínica"</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AVISO ANTIGOLPE ============ -->
+    <section class="aviso-golpe" aria-labelledby="titulo-golpe">
+      <div class="container">
+        <h2 id="titulo-golpe">⚠️ Atenção a golpes</h2>
+        <p>
+          Nosso <strong>único WhatsApp oficial</strong> é <strong>("DDD") "Número do WhatsApp"</strong>.
+          Não solicitamos pagamentos antecipados, PIX de "sinal" ou dados bancários por outros números.
+          Na dúvida, ligue para <strong>("DDD") "Telefone fixo"</strong>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="rodape">
+    <div class="container rodape__grid">
+      <div>
+        <span class="logo__placeholder logo__placeholder--claro">logo aqui</span>
+        <p class="rodape__nome">"Nome da clínica"</p>
+        <p>CNPJ: "CNPJ da clínica"</p>
+        <p>Inscrição da clínica no CRO-"UF": "Número de inscrição da clínica"</p>
+      </div>
+      <div>
+        <h2 class="rodape__titulo">Responsável técnico</h2>
+        <p>Dr(a). "Nome do responsável técnico"<br>CRO-"UF" "Número do CRO"</p>
+      </div>
+      <div>
+        <h2 class="rodape__titulo">Contato</h2>
+        <address>
+          "Rua e número" – "Bairro"<br>"Cidade"/"UF" – CEP "CEP"<br>
+          <a href="tel:+55NUMERO_TELEFONE">("DDD") "Telefone fixo"</a><br>
+          <a href="https://wa.me/NUMERO_WHATSAPP" target="_blank" rel="noopener noreferrer">WhatsApp: ("DDD") "Número do WhatsApp"</a>
+        </address>
+      </div>
+    </div>
+    <div class="container rodape__base">
+      <p>© <span id="ano">2026</span> "Nome da clínica". Todos os direitos reservados.</p>
+      <p><a href="politica-de-privacidade.html">Política de Privacidade</a></p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp (link puro, sem plugin de terceiros) -->
+  <a class="btn-whatsapp-flutuante"
+     href="https://wa.me/NUMERO_WHATSAPP?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Agendar consulta pelo WhatsApp">
+    <img src="img/whatsapp.svg" alt="" width="28" height="28">
+    <span class="btn-whatsapp-flutuante__texto">Agendar</span>
+  </a>
+</body>
+</html>
